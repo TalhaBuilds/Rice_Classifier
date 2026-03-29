@@ -1,0 +1,15 @@
+2. Open karo aur ye content copy-paste karo:  
+
+```text
+# Python cache files
+__pycache__/
+*.pyc
+
+# Ignore model files if too large
+*.h5
+
+# Ignore dataset
+data/
+
+# Environment files
+.env

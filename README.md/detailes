@@ -1,0 +1,25 @@
+# Rice Classifier
+
+## Description
+A CNN-based deep learning model to classify types of rice grains.
+
+## Folder Structure
+- `src/` → Training and prediction scripts or notebooks
+- `models/` → Trained model files (e.g., rice_model_v1.h5)
+- `data/` → Dataset (optional, provide link instead of uploading)
+- `notebooks/` → Optional exploration notebooks
+- `images/` → Confusion matrix, accuracy graphs, screenshots
+- `README.md` → Project description
+
+
+
+## Usage
+1. Install dependencies:
+```bash
+pip install -r requirements.txt
+Train model:
+python src/train_model.py
+Predict on new image:
+python src/predict.py --image path/to/image.jpg
+Results
+Accuracy: 95%
